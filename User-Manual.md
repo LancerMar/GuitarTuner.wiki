@@ -8,9 +8,6 @@ The most convenient way to retune the guitar is to adjust each string when they 
 
 We run our software on **Raspberry Pi MOdel 4b**, and connect **a I2S microphone** on it. In that way we can receive the sound of guitar and analyse them in real-time.  
 
-## Flow chart
-
-
 ## References
 
 Use standard microphone get the real-time voice singnal of guitar，it help guitar users to calibrate the tones of each string.
