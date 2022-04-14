@@ -19,3 +19,5 @@ Our UI is refreshed at a fixed frequency of 25Hz. If this refresh rate is greate
 
 ## Performance
 When the user hits the guitar string, The frequency of the maximum amplitude in the current data will be detected and the difference with the actual frequency will be calculated in real-time and displayed on the interface.
+
+Similarly, the difference value display is refreshed at a frequency of 25Hz, which is greater than the visual delay of the human eye by 10Hz, so the display of the difference value is real-time
