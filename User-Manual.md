@@ -37,18 +37,7 @@ https://www.sparkfun.com/datasheets/BreakoutBoards/I2SBUS.pdf
 
 https://cdn-learn.adafruit.com/downloads/pdf/adafruit-i2s-mems-microphone-breakout.pdf
 
-# Diagram
-## sequence diagram for data transfer
+# sequence diagram
 ![](../files/sequenceDiagram.PNG)
 
-## FAQ
-ALSA Library : sound driver ; get data from sound card(Linux)
-
-arecord : can read the source, it`s helpful to write our own driver
-
-FFtw 3 lib : FFT Processing library
-
-display: recommended use QT 
-
-install "Doxygen" :literate programme tool 
 
