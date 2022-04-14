@@ -11,8 +11,8 @@ calculation. While based on Nyquist theory, the largest frequency that can be de
 While the mouse could click the button on the Qt button, when it is clicked, the standard tuning pitch is changed for specific string.
 Qt runs in main thread.
 
-## frequency spectrum display
+## Frequency spectrum display
 When reading data into a buffer, the FFT happend and results outputs to Qt to display the spectrum. The frequency spectrum has been low passed to avoid potential harmonics.
 
-## performance
+## Performance
 When user hits the guitar string, the resulted spectrum is shown. The thermo shows whether you should loose or tighten your string, (real - expect) calculation is shown.
