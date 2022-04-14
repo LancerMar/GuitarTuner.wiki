@@ -16,7 +16,7 @@ We run our software on **Raspberry Pi MOdel 4b**, and connect **a I2S microphone
 Use standard microphone get the real-time voice singnal of guitar，it help guitar users to calibrate the tones of each string.
 
 According to Equal temperament(12 Equal temperament(12-TET)), we use 440Hz as our reference pitch, we got open tunings of each string.
-![](/files/standardTuning.PNG)
+![](files/standardTuning.PNG)
 
 Calculation Method:
 
