@@ -1,0 +1,13 @@
+Welcome to the GuitarTuner wiki!
+
+Here you can find instructions for how to install and use the DrumPi application.
+
+- [Installation Guide](https://github.com/LancerMar/Guitartuner/wiki/Installation-Guide)
+- [User Manual](https://github.com/LancerMar/Guitartuner/wiki/User-Manual)
+- [Documentation](https://LancerMar.github.io/Guitartuner/html/index.html)
+- [Realtime Analysis](https://github.com/LancerMar/Guitartuner/wiki/Realtime-Analysis)
+
+Contributors:
+* Haotian Shi - 2520366S
+* Jiwei Ma - 2638638M
+* Yuqing XIE - 2635797X
