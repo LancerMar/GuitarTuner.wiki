@@ -1,4 +1,4 @@
-Welcome to the DrumPi user manual! Here you can find instructions on how to user Guitartuner application.
+Welcome to the Guitartuner user manual! Here you can find instructions on how to user Guitartuner application.
 
 ## Start and stop application
 
