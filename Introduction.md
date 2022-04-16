@@ -35,6 +35,6 @@ https://www.sparkfun.com/datasheets/BreakoutBoards/I2SBUS.pdf
 https://cdn-learn.adafruit.com/downloads/pdf/adafruit-i2s-mems-microphone-breakout.pdf
 
 # sequence diagram
-![](../files/sequenceDiagram.PNG)
+![](https://github.com/LancerMar/GuitarTuner/blob/main/files/sequenceDiagram.PNG)
 
 
