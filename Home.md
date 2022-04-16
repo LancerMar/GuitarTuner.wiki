@@ -6,7 +6,7 @@ Here you can find instructions for how to install the GuitarTuner application an
 
 - [User Manual](https://github.com/LancerMar/Guitartuner/wiki/User-Manual)
 
-- [Documentation](https://LancerMar.github.io/Guitartuner/html/index.html)
+- [Documentation](https://lancermar.github.io/GuitarTuner/docs/html/index.html)
 
 - [Realtime Analysis](https://github.com/LancerMar/Guitartuner/wiki/Realtime-Analysis)
 
