@@ -3,8 +3,11 @@ Welcome to the GuitarTuner wiki!
 Here you can find instructions for how to install the GuitarTuner application and how to use this guitar tuner, have fun and enjoy it!
 
 - [Installation Guide](https://github.com/LancerMar/Guitartuner/wiki/Installation-Guide)
+
 - [User Manual](https://github.com/LancerMar/Guitartuner/wiki/User-Manual)
+
 - [Documentation](https://LancerMar.github.io/Guitartuner/html/index.html)
+
 - [Realtime Analysis](https://github.com/LancerMar/Guitartuner/wiki/Realtime-Analysis)
 
 Contributors:
