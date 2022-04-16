@@ -15,4 +15,4 @@ Here you can find instructions for how to install the GuitarTuner application an
 Contributors:
 * Haotian Shi - 2520366S
 * Jiwei Ma - 2638638M
-* Yuqing XIE - 2635797X
+* Yuqing Xie - 2635797X
