@@ -1,6 +1,6 @@
 Welcome to the GuitarTuner wiki!
 
-Here you can find instructions for how to install and use the DrumPi application, and how to use this guitar tuner, have fun and enjoy it!
+Here you can find instructions for how to install the GuitarTuner application and how to use this guitar tuner, have fun and enjoy it!
 
 - [Introducton](https://github.com/LancerMar/Guitartuner/wiki/User-Manual)
 - [Installation Guide](https://github.com/LancerMar/Guitartuner/wiki/Installation-Guide)
