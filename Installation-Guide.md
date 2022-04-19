@@ -17,7 +17,7 @@ In order for the Guitartuner program to function correctly, the following prereq
 
 To install these prerequisites, run the following in a terminal:
 ```
-sudo apt-get install libasound2-dev python3-pip libboost-test-dev libfftw3-dev qtdeclarative5-dev-tools libqwt-qt5-dev qtmultimedia5-dev qtbase5-dev
+sudo apt-get install libasound2-dev python3-pip libboost-all-dev libfftw3-dev qtdeclarative5-dev-tools libqwt-qt5-dev qtmultimedia5-dev qtbase5-dev
 ```
 linking
 ```
