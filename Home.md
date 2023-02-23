@@ -13,6 +13,6 @@ Here you can find instructions for how to install the GuitarTuner application an
 - [Realtime Analysis](https://github.com/LancerMar/Guitartuner/wiki/Realtime-Analysis)
 
 Contributors:
-* Haotian Shi - 2520366S
 * Jiwei Ma - 2638638M
+* Haotian Shi - 2520366S
 * Yuqing Xie - 2635797X
